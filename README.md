@@ -19,5 +19,12 @@ Does momentum predict U.S. industry returns? A reproducible study of 100 years o
 - Reports negative findings too. The signal is real, but it disappears once you control for stock-level momentum, and it has been weak since 2009.
 - Python (pandas, NumPy, SciPy, scikit-learn), 36 automated tests
 
+**[Market-Making Simulator](https://github.com/luke-ledva/market-making-simulator)**
+How should a market maker set bid and ask prices while managing inventory risk? A Monte Carlo study of optimal quoting.
+- Replicates Avellaneda & Stoikov (2008) and compares it with the exact optimal solution (Guéant, Lehalle & Fernandez-Tapia 2013)
+- Simulator validated against the analytic optimum; the paper's approximation trails it on risk-adjusted P&L by 4% at moderate risk aversion and by up to 56% at high risk aversion
+- Tests adverse selection, maximum-likelihood calibration of the fill model, and misspecified volatility
+- Python (NumPy, SciPy), 22 automated tests
+
 **Project MidKnight** (U.S. Naval Academy capstone)
 A 9.8-pound kinetic counter-drone system. It won Best Capstone Project and the Best Weapons Engineering Award. No public code or documentation.
