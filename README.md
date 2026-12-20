@@ -26,5 +26,12 @@ How should a market maker set bid and ask prices while managing inventory risk? 
 - Tests adverse selection, maximum-likelihood calibration of the fill model, and misspecified volatility
 - Python (NumPy, SciPy), 22 automated tests
 
+**[Volatility Risk Premium](https://github.com/luke-ledva/volatility-risk-premium)**
+Do options sellers earn the gap between implied and realised S&P 500 volatility? A hedged short-straddle backtest, 1990–2026.
+- Implied volatility (VIX) exceeds realised volatility in 86% of months; a delta-hedged short straddle earns about 1% of the index per month, in and out of sample
+- Crash risk is the cost: negatively skewed returns, worst month −8.5% (September 2008)
+- Costs cut the result by about two-thirds at realistic levels, and it breaks even at option bid-asks near 22% of premium
+- Validated against the gamma-theta approximation; 18 automated tests
+
 **Project MidKnight** (U.S. Naval Academy capstone)
 A 9.8-pound kinetic counter-drone system. It won Best Capstone Project and the Best Weapons Engineering Award. No public code or documentation.
