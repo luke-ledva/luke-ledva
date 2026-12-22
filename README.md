@@ -10,6 +10,14 @@ I'm interested in financial markets, statistics and building systems that turn d
 
 #### Projects
 
+**[Defense Procurement Alpha](https://github.com/luke-ledva/defense-procurement-alpha)**
+Does U.S. defense procurement predict the financials of public defence contractors? Lagged, out-of-sample tests on four firms.
+- Procurement growth tracks revenue growth at 90 to 180 day lags, but the link disappears once the company's own growth is controlled for, and it does not replicate in the 2024 holdout
+- No gain in out-of-sample forecasts from procurement, and no detectable link to abnormal returns
+- Holdout re-run after an independent audit; both versions reported. The audit found 14 issues, each fixed or disclosed
+- Weekly prospective collection of USAspending snapshots, hashed and never overwritten
+- Python (pandas, NumPy, scikit-learn), 21 automated tests, MIT licence
+
 **[Quantitative Investment Research](https://github.com/luke-ledva/quantitative-investment-research)**
 Does momentum predict U.S. industry returns? A reproducible study of 100 years of data (1926–2026).
 - Signals built with no look-ahead, and a backtester that charges transaction costs on actual turnover
@@ -32,6 +40,18 @@ Do options sellers earn the gap between implied and realised S&P 500 volatility?
 - Crash risk is the cost: negatively skewed returns, worst month −8.5% (September 2008)
 - Costs cut the result by about two-thirds at realistic levels, and it breaks even at option bid-asks near 22% of premium
 - Validated against the gamma-theta approximation; 18 automated tests
+
+**[Portfolio Risk Engine](https://github.com/luke-ledva/portfolio-risk-engine)**
+Portfolio construction on 90 years of U.S. industry returns: six rules, pre-specified hypotheses and a chronological out-of-sample test.
+- Two rules reduce risk, as pre-specified. Risk parity's Sharpe advantage is significant only against monthly-rebalanced equal weight
+- No Sharpe difference is significant against a cost-fair benchmark, so the project does not show an investable strategy
+- Negative results are reported alongside the positive ones
+
+**[Earnings Alpha Research Engine](https://github.com/luke-ledva/earnings-alpha-research)**
+Do fundamental signals from 10-K and 10-Q filings predict stock returns over 5, 21 and 63 trading days?
+- No fundamental signal passes the multiple-testing correction on the 2020–2025 holdout
+- Survivorship bias is disclosed: the sample contains only companies with a ticker today
+- Every audit issue and every exclusion is logged
 
 **Project MidKnight** (U.S. Naval Academy capstone)
 A 9.8-pound kinetic counter-drone system. It won Best Capstone Project and the Best Weapons Engineering Award. No public code or documentation.
