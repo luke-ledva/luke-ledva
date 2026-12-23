@@ -8,13 +8,15 @@ I study how noisy information, model uncertainty, and practical constraints affe
 
 | Project | Research question and finding |
 |---|---|
+| [Adaptive Market-Making](https://github.com/luke-ledva/adaptive-market-making) | Does adapting under model uncertainty improve stochastic quote control? Audited Monte Carlo research compares bundled adaptive and static policies: uncertainty-aware adaptation improves on naive adaptation, not static Avellaneda–Stoikov. |
 | [Defense Procurement Alpha](https://github.com/luke-ledva/defense-procurement-alpha) | Can federal contract obligations predict contractor financial performance? A four-firm study finds no incremental forecast benefit or replicated holdout relationship. Weekly hashed snapshots support future point-in-time research. |
-| [Market-Making Simulator](https://github.com/luke-ledva/market-making-simulator) | How do approximate quotes compare with the exact bounded-inventory GLFT solution? Monte Carlo experiments examine risk aversion, numerical convergence, parameter misspecification, and adverse selection. |
+| [Order-Book Alpha](https://github.com/luke-ledva/order-book-alpha-research) | Receipt-time-aware, checksum-verified BTC/USD prediction over a post-pilot chronological holdout. Imbalance predicts midpoint movement in this short sample; execution profitability is untested. |
 | [Portfolio Risk Engine](https://github.com/luke-ledva/portfolio-risk-engine) | Which allocation rules reduce risk? Ninety years of industry returns show risk reduction for two rules, but no significant Sharpe advantage against a cost-fair benchmark. |
 | [Industry Momentum](https://github.com/luke-ledva/quantitative-investment-research) | Does industry momentum survive known factors and overfitting? A century of data, factor regressions and a 144-configuration search show limited independent alpha. |
 
 ### Additional investigations
 
+- [Market-Making Simulator](https://github.com/luke-ledva/market-making-simulator) — Compares Avellaneda–Stoikov approximations against the bounded-inventory GLFT solution, validated analytically and numerically.
 - [Earnings Alpha Research](https://github.com/luke-ledva/earnings-alpha-research) — Filing-based equity signals in a 99-company sample; no signal survives the main holdout multiple-testing correction. Survivorship and price-history limitations are disclosed.
 - [Volatility Risk Premium](https://github.com/luke-ledva/volatility-risk-premium) — Models synthetic delta-hedged straddles using VIX as a pricing proxy, separating the volatility premium from crash exposure and hypothetical costs. No observed historical option executions.
 
